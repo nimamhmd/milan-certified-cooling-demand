@@ -1,0 +1,17 @@
+Construction,Nearest typical-year month,Mirror (adopted),No excess,Hold nearest month,Annual harmonic,"Mirror, doubled"
+"Energy-weighted excess, June to August (K)",1.4104,1.4104,1.4104,1.4104,1.4104,1.4104
+"Energy-weighted excess, September to December (K)",1.003,1.0245,0,1.3024,1.5685,2.0489
+"Energy-weighted excess, annual (K)",1.1158,1.123,0.7815,1.2156,1.3043,1.4644
+Reference total (GWh/yr),30.7894,30.7903,30.0795,31.4786,31.5897,31.6839
+End-century total (GWh/yr),80.4954,80.4994,78.2684,82.1575,82.5024,82.9909
+"Response ratio, end-century over reference",2.6144,2.6144,2.6021,2.61,2.6117,2.6193
+Change of the response ratio against the airport reference (%),-10.5245,-10.5228,-10.9466,-10.6763,-10.617,-10.3551
+Change of the simulated urban factor (%),-9.5589,-9.5589,-9.5589,-9.5589,-9.5589,-9.5589
+"Level change, present (%)",28.5077,28.5116,25.5445,31.384,31.848,32.2411
+"Level change, end-century (%)",14.9829,14.9886,11.8016,17.3571,17.8497,18.5474
+Share of end-century demand in September to December (%),20.9448,20.9487,18.6953,22.5441,22.8679,23.3218
+Rank correlation with the airport-referenced field,0.9997,0.9997,0.9998,0.9997,0.9997,0.9996
+Top-decile cells retained,55,55,55,55,55,55
+Top-decile cells,55,55,55,55,55,55
+Cells top-decile under all 12 climate models,53,53,54,53,53,53
+Identified records,11856,11856,11856,11856,11856,11856

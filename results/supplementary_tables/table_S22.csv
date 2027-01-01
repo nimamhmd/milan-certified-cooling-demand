@@ -1,0 +1,5 @@
+Grouping,Groups,Range of k,End-century demand (GWh/yr),"Mean error, held-out (%)",Median balance point (°C),Top-decile cells shared (of 55)
+Common k (adopted),1,0.914,70.0,5.6,18.6,55
+Construction period,5,0.78–1.17,70.4,5.4,18.6,55
+Floor position,3,0.77–0.95,69.7,5.8,18.5,55
+15 building groups,15,0.44–1.31,69.8,5.7,18.5,55

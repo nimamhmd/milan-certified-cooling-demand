@@ -1,0 +1,16 @@
+Selection,A0 adopted,A1 latest,A2 earliest,A3 largest heated area,A4 smallest heated area,C1 address point inside the footprint,C2 inside or within 10 m
+Records,12349,12349,12349,12349,12349,5452,10837
+Footprints,12349,12349,12349,12349,12349,5452,10837
+Footprints with the same certificate as A0,12349,5530,3706,4510,4496,5452,10837
+Certified basis (GWh/yr),22.3383,24.0025,29.3305,35.5571,19.5165,10.1104,19.7234
+Identified records,11856,11906,11845,11794,11884,5303,10423
+Coefficient k,0.9137,0.8173,0.8277,0.9537,0.7792,0.9317,0.9303
+ERA5-Land 2015-2024 (GWh/yr),23.9592,25.7338,31.4353,38.0952,20.9178,10.8481,21.1555
+SSP5-8.5 2080-2100 (GWh/yr),70.0065,75.1917,91.8509,111.3106,61.1199,31.6972,61.8142
+Held-out error (%),5.6013,5.6484,5.6894,5.7453,5.6996,5.5578,5.5971
+Median balance point (°C),18.5542,18.4613,18.7228,18.4944,18.6888,18.5402,18.5547
+"Top-decile share, end-century (%)",41.8933,41.558,40.3554,40.0042,39.2288,46.2224,42.4675
+"Rank correlation, present to end-century",0.9927,0.9929,0.9919,0.9906,0.9924,0.9893,0.9928
+Top-decile cells shared with the adopted selection,55,48,45,44,49,28,46
+Rank correlation with the adopted selection,1,0.9822,0.9688,0.9467,0.9733,0.9044,0.9734
+Floor-area share of the variance partition (%),80.6562,80.2901,79.2329,81.7285,79.087,81.4129,83.6761

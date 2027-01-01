@@ -1,0 +1,16 @@
+Climate model,Institution,Effective climate sensitivity (K),"End-century demand, SSP5-8.5 (GWh/yr)"
+CanESM5,"CCCma, Canada",5.64,78.6
+HadGEM3-GC31-LL,"Met Office Hadley Centre, United Kingdom",5.55,84.6
+CESM2,"NCAR, United States",5.15,71.6
+CNRM-ESM2-1,"CNRM-CERFACS, France",4.79,66.0
+IPSL-CM6A-LR,"IPSL, France",4.70,80.4
+EC-Earth3,"EC-Earth consortium, Europe",4.26,84.7
+ACCESS-ESM1-5,"CSIRO, Australia",3.88,68.5
+CMCC-ESM2,"CMCC, Italy",3.58,70.7
+MPI-ESM1-2-HR,"MPI-M, Germany",2.98,59.8
+GFDL-ESM4,"NOAA-GFDL, United States",2.65,48.7
+MIROC6,"JAMSTEC and partners, Japan",2.60,62.3
+NorESM2-MM,"NCC, Norway",2.49,64.2
+Mean of all 12 models,,,70.0 (ratio 2.92)
+Without the three models above 5 K,,,67.3 (ratio 2.81); range 48.7–84.7; 55 of 55 top-decile cells
+Only the six models below 4 K,,,62.4 (ratio 2.60); range 48.7–70.7; 55 of 55 top-decile cells

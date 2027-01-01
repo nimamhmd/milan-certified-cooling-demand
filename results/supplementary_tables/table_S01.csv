@@ -1,0 +1,21 @@
+Quantity,Value,Unit
+certified basis (sum of certified cooling energy of the linked records),22.3383,GWh/yr
+calibration coefficient k,0.9137,
+calibration target (SSP5-8.5 2080-2100 over ERA5-Land 2015-2024),2.9219,
+linked records,12349,records
+records passing the operator screen,12001,records
+identified records at the root,11856,records
+records assigned a group response,493,records
+share of end-century demand carried by records with a group response,2.8392,%
+"total, ERA5-Land 1990-2024",20.6985,GWh/yr
+"total, ERA5-Land 2015-2024",23.9592,GWh/yr
+"total, CMIP6 1990-2014",21.9411,GWh/yr
+"total, SSP2-4.5 2030-2050",31.8669,GWh/yr
+"total, SSP5-8.5 2030-2050",34.7129,GWh/yr
+"total, SSP2-4.5 2080-2100",43.6836,GWh/yr
+"total, SSP5-8.5 2080-2100",70.0065,GWh/yr
+climate-model range at CMIP6 1990-2014,20.113 to 23.093 (mean 21.941),GWh/yr
+climate-model range at SSP2-4.5 2030-2050,26.083 to 35.469 (mean 31.867),GWh/yr
+climate-model range at SSP5-8.5 2030-2050,26.017 to 41.162 (mean 34.713),GWh/yr
+climate-model range at SSP2-4.5 2080-2100,33.664 to 50.770 (mean 43.684),GWh/yr
+climate-model range at SSP5-8.5 2080-2100,48.682 to 84.678 (mean 70.006),GWh/yr

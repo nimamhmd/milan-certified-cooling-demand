@@ -1,0 +1,12 @@
+Quantity,Minimum,5th percentile,Median,95th percentile,Maximum
+Certified basis (GWh/yr),24.9495,25.1662,25.5709,26.0501,26.3536
+Coefficient k,0.7827,0.7935,0.8129,0.8317,0.8426
+Identified records,11818,11820.95,11845.5,11867.05,11876
+ERA5-Land 2015-2024 (GWh/yr),26.7438,26.96,27.4104,27.9156,28.2469
+SSP5-8.5 2080-2100 (GWh/yr),78.1428,78.7745,80.0907,81.5667,82.5347
+Held-out error (%),5.652,5.662,5.7027,5.7542,5.7826
+"Top-decile share, end-century (%)",39.6719,39.9352,40.7168,41.4736,41.9121
+Top-decile cells shared with the adopted selection,44,46,48,50,51
+Rank correlation with the adopted selection,0.9636,0.9660,0.9731,0.9765,0.9788
+"Rank correlation, present to end-century",0.9899,0.9906,0.9918,0.9926,0.9928
+Floor-area share of the variance partition (%),78.0905,79.0882,82.3141,85.1183,87.8746

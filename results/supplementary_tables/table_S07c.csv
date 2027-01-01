@@ -1,0 +1,12 @@
+Quantity,Value
+Cohort records,12349
+Footprints with a selection,12343
+Same certificate as the cohort,12269
+Same certificate as the cohort (%),99.3522
+Different certificate,74
+Footprints without a selection with a cooling requirement,6
+Same certificate under the latest-certificate rule (%),34.4562
+"Footprints selected by the rule, total",13684
+Footprints selected by the rule but not in the cohort,1341
+Of which without a height reconstruction,77
+Register fields counted,206

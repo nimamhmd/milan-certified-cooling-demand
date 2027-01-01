@@ -1,0 +1,27 @@
+Cohort,Earlier cohort (P),Earlier cohort (P),Cohort of this paper (C),Cohort of this paper (C),Cadastral units on the cohort footprints (B1),Cadastral units on the cohort footprints (B1),Cadastral units on all linked footprints (B2),Cadastral units on all linked footprints (B2)
+Target choice,Adopted,Cohort-specific,Adopted,Cohort-specific,Adopted,Cohort-specific,Adopted,Cohort-specific
+Target,2.9219,2.9238,2.9219,2.9239,2.9219,2.8605,2.9219,2.8589
+Records,12365,12365,12349,12349,101334,101334,131572,131572
+Footprints,12365,12365,12349,12349,12345,12345,16435,16435
+Certified basis (GWh/yr),22.3728,22.3728,22.3383,22.3383,192.2834,192.2834,248.0787,248.0787
+Coefficient k,0.914,0.9127,0.9137,0.9123,0.6424,0.6747,0.6363,0.669
+Identified records,11871,11871,11856,11856,95632,95644,123839,123814
+Median balance point (°C),18.5521,18.5585,18.5542,18.5609,18.5095,18.2955,18.4735,18.2542
+ERA5-Land 1990-2024 (GWh/yr),20.7305,20.7291,20.6985,20.6971,178.262,178.6448,229.9933,230.4973
+ERA5-Land 2015-2024 (GWh/yr),23.9961,23.9969,23.9592,23.96,205.8895,205.6642,265.615,265.319
+CMIP6 1990-2014 (GWh/yr),21.9747,21.9728,21.9411,21.9391,188.8686,189.3895,243.6868,244.3727
+SSP2-4.5 2030-2050 (GWh/yr),31.9157,31.9219,31.8669,31.8733,273.1876,271.4646,352.4099,350.1395
+SSP5-8.5 2030-2050 (GWh/yr),34.7661,34.7752,34.7129,34.7223,297.5964,295.0658,383.8936,380.5576
+SSP2-4.5 2080-2100 (GWh/yr),43.7505,43.7683,43.6836,43.702,374.3565,369.3984,482.899,476.3569
+SSP5-8.5 2080-2100 (GWh/yr),70.1142,70.1617,70.0065,70.0559,601.5892,588.3028,776.1014,758.5337
+Held-out error (%),5.6018,5.578,5.6013,5.5764,5.8373,6.6164,5.8456,6.6424
+"Climate-model minimum, end-century (GWh/yr)",48.7563,48.7796,48.6815,48.7058,417.8265,411.3062,539.0079,530.3955
+"Climate-model maximum, end-century (GWh/yr)",84.8079,84.8721,84.6777,84.7445,729.2111,711.2249,940.832,917.0316
+Populated cells,554,554,546,546,546,546,563,563
+Top-decile cells,56,56,55,55,55,55,57,57
+"Top-decile share, end-century (%)",42.3555,42.3563,41.8933,41.8941,32.3232,32.3113,32.4087,32.3949
+"Rank correlation, present to end-century",0.9925,0.9925,0.9927,0.9927,0.991,0.9912,0.9924,0.9927
+Cells top-decile under all 12 climate models,53,53,53,53,52,52,54,54
+Rank correlation with the cohort C field (common cells),0.9997,0.9997,1,1,0.885,0.8849,0.8916,0.8913
+Top-decile cells shared with the adopted selection,56,56,55,55,37,37,38,38
+Floor-area share of the variance partition (%),81.9029,81.9029,80.6562,80.6562,85.7523,85.7523,89.7713,89.7713

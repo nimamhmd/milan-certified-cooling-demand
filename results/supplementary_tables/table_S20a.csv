@@ -1,0 +1,8 @@
+Ranking,Top-decile cells shared (of 55),Spearman correlation,Share of end-century demand in the selected cells (%)
+Certified heated floor area,50,0.975,41.0
+Number of certificates,39,0.963,38.3
+Gross floor area of the linked buildings,38,0.873,35.8
+Certified demand (register values),50,0.992,41.5
+Reference-climate demand with one common response,50,0.993,41.5
+Simulated response of the building group,50,0.994,41.6
+Certificate-level projection (this study),55,1.000,41.9

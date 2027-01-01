@@ -1,0 +1,18 @@
+Target,Structural lower bound,Projected on the simulation constraint,Certificate-implied shape,"Specification envelope, high",Adopted central,Constrained upper bound,Structural upper bound
+Target value,2.7202,2.8442,2.8576,2.8718,2.9219,2.9699,3.0066
+Coefficient k,1.0837,0.974,0.9634,0.9526,0.9137,0.8805,0.854
+Identified records,11859,11856,11854,11856,11856,11857,11850
+Identified share of certified energy,0.9704,0.9724,0.9723,0.9724,0.9726,0.9734,0.973
+ERA5-Land 1990-2024 (GWh/yr),20.8485,20.7566,20.7466,20.7362,20.6985,20.6637,20.6352
+ERA5-Land 2015-2024 (GWh/yr),23.8649,23.9233,23.9295,23.9359,23.9592,23.9794,23.9966
+CMIP6 1990-2014 (GWh/yr),22.1544,22.0229,22.009,21.9944,21.9411,21.8913,21.8515
+SSP2-4.5 2030-2050 (GWh/yr),31.189,31.6057,31.6508,31.6978,31.8669,32.0215,32.1476
+SSP5-8.5 2030-2050 (GWh/yr),33.7207,34.3303,34.3961,34.4651,34.7129,34.9414,35.1262
+SSP2-4.5 2080-2100 (GWh/yr),41.7497,42.938,43.0663,43.2012,43.6836,44.1336,44.4917
+SSP5-8.5 2080-2100 (GWh/yr),64.9167,68.0433,68.3813,68.7402,70.0065,71.2174,72.1481
+Held-out error (%),8.2043,6.604,6.4313,6.2499,5.6013,4.997,4.5153
+"Climate-model minimum, end-century (GWh/yr)",46.1658,47.7107,47.8778,48.0543,48.6815,49.2741,49.738
+"Climate-model maximum, end-century (GWh/yr)",77.8519,82.0427,82.4968,82.9807,84.6777,86.3163,87.5589
+"Top-decile share, end-century (%)",41.7124,41.7996,41.8095,41.8164,41.8933,41.9285,41.9937
+Top-decile cells shared with the adopted target (of 55),55,55,55,55,55,55,55
+Rank correlation with the adopted end-century field,0.9996,0.9998,0.9998,0.9998,1,1,1

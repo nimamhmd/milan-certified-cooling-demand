@@ -1,0 +1,17 @@
+Record order,Link,Reason
+805,link 01,certificate linked to two touching footprints (address point equidistant); the footprint carrying fewer certificates at the address is dropped
+6816,link 02,certificate linked to two touching footprints (address point equidistant); the footprint carrying fewer certificates at the address is dropped
+6817,link 03,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+6818,link 04,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+6819,link 05,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+8138,link 06,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+8139,link 07,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+8140,link 08,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+8433,link 09,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+9468,link 10,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+11003,link 11,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+11584,link 12,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+11585,link 13,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+11586,link 14,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+11587,link 15,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality
+12235,link 16,footprint centroid outside the municipal boundary (DBT2012 A090101): a Milan address geocoded onto a footprint of a neighbouring municipality

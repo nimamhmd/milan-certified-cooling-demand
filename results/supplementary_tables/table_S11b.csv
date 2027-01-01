@@ -1,0 +1,34 @@
+Climatology,"Adopted, monthly record of 2021, 2022, 2023 and 2025",ERA5-Land daily 2015-2024,ERA5-Land daily 1990-2024
+Coefficient k,0.9137,0.9045,0.9026
+Objective residual,4.441e-16,-1.776e-15,-1.554e-14
+Identified records,11856,11885,11845
+Identified share of certified energy,0.9726,0.9734,0.9727
+Offset of the record to the normals (K),-1.3344,-0.3523,0.4888
+"Balance point, 5th percentile (°C)",7.9419,8.2978,8.525
+"Balance point, 25th percentile (°C)",15.4047,15.573,15.7507
+Median balance point (°C),18.5542,18.6811,18.7999
+"Balance point, 75th percentile (°C)",21.1014,21.1563,21.2732
+"Balance point, 95th percentile (°C)",23.8667,23.7916,23.9662
+ERA5-Land 1990-2024 (GWh/yr),20.6985,20.7559,20.0859
+ERA5-Land 2015-2024 (GWh/yr),23.9592,24.0718,23.4725
+CMIP6 1990-2014 (GWh/yr),21.9411,21.6603,20.8803
+SSP2-4.5 2030-2050 (GWh/yr),31.8669,31.6795,30.6615
+SSP5-8.5 2030-2050 (GWh/yr),34.7129,34.5636,33.4868
+SSP2-4.5 2080-2100 (GWh/yr),43.6836,43.6411,42.3736
+SSP5-8.5 2080-2100 (GWh/yr),70.0065,70.3355,68.5844
+Shift of the 1990-2024 case (K),-1.6488,-0.6853,-0.0003
+Shift of the 2015-2024 case (K),-0.9568,-9.863e-05,0.7198
+"Residual, SSP2-4.5 2030-2050 (%)",-5.7395,-6.7324,-7.4247
+"Residual, SSP5-8.5 2030-2050 (%)",-5.8817,-6.7249,-7.3235
+"Residual, SSP2-4.5 2080-2100 (%)",-5.1826,-5.718,-6.1189
+Held-out error (%),5.6013,6.3917,6.9557
+"Climate-model minimum, end-century (GWh/yr)",48.6815,48.7034,47.345
+"Climate-model maximum, end-century (GWh/yr)",84.6777,85.1981,83.185
+Populated cells,546,546,546
+Top-decile cells,55,55,55
+"Top-decile share, present (%)",40.3562,40.3678,40.3306
+"Top-decile share, end-century (%)",41.8933,41.8841,41.9787
+"Top-decile cells retained, present to end-century",50,50,50
+"Rank correlation, present to end-century",0.9927,0.9923,0.9925
+Top-decile cells shared with the adopted selection,55,55,55
+Rank correlation with the adopted selection,1,0.9997,1

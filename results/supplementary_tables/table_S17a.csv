@@ -1,0 +1,12 @@
+Field,Certified,Certified,Present,Present,End-century,End-century
+Tier,FDR q <= 0.05,"p <= 0.05, no control",FDR q <= 0.05,"p <= 0.05, no control",FDR q <= 0.05,"p <= 0.05, no control"
+Cut-off p,0.0028,0.05,0.0028,0.05,0.0029,0.05
+Not significant,515,399,515,399,514,409
+High-high,27,76,27,77,29,74
+Low-high,2,6,2,5,2,5
+Low-low,2,64,2,64,1,57
+High-low,0,1,0,1,0,1
+Share of the field in high-high cells (%),18.8126,44.0724,18.8862,44.3304,21.0122,44.4782
+Top-decile cells in high-high cells,23,45,23,44,23,41
+Top-decile cells,55,55,55,55,55,55
+Significant cells,31,147,31,147,32,137

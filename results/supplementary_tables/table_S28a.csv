@@ -1,0 +1,7 @@
+Reason,Footprints,In the restored cohort
+Building table and certificate table held different certificates,"1,342","1,339"
+of which centroid outside the municipality,3,0
+No row in the certificate table; certificate shared with another restored building,1,0
+Excluded: centroid outside the municipality,14,0
+Excluded: second link of a certificate assigned to two footprints,2,0
+Total,"1,359","1,339"

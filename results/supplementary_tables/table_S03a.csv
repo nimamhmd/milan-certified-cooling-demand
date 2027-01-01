@@ -1,0 +1,37 @@
+Candidate transfer,"Held-out RMSE, record-weighted mean","Held-out RMSE, plain mean"
+"degree-days, base selected in the folds, affine",0.1198,0.1192
+"degree-hours, base selected in the folds, affine",0.1209,0.1206
+"degree-days, base selected in the folds, free quadratic",0.1214,0.121
+"degree-days, base selected in the folds, quadratic",0.122,0.1212
+"degree-days, base selected in the folds, spline",0.1222,0.1218
+"degree-days, base selected in the folds, cubic",0.1222,0.1219
+"degree-days, base selected in the folds, proportional",0.1236,0.1227
+"degree-hours, base selected in the folds, proportional",0.1237,0.1229
+"degree-hours, base selected in the folds, quadratic",0.1241,0.1237
+"degree-hours, base selected in the folds, free quadratic",0.1241,0.124
+"degree-hours, base 19 °C, affine",0.1246,0.124
+"degree-hours, base 19 °C, proportional",0.1248,0.1242
+"degree-hours, base selected in the folds, cubic",0.1249,0.1248
+"degree-days, base 19 °C, affine",0.1251,0.1246
+"degree-hours, base selected in the folds, spline",0.1252,0.1251
+"degree-hours, base selected in the folds, identity",0.1253,0.1269
+"degree-days, base 19 °C, proportional",0.1255,0.1252
+"degree-hours, base 19 °C, quadratic",0.1262,0.1255
+"degree-days, base 19 °C, quadratic",0.1268,0.1262
+"degree-days, base selected in the folds, identity",0.1285,0.1273
+"degree-hours, base 19 °C, spline",0.1296,0.1289
+"degree-days, base 19 °C, spline",0.1305,0.1299
+"degree-days, base selected in the folds, power",0.1317,0.1332
+"degree-hours, base 22 °C, affine",0.1332,0.1323
+"degree-hours, base 22 °C, quadratic",0.1338,0.1329
+"degree-days, base 22 °C, affine",0.1364,0.1356
+"degree-hours, base 22 °C, spline",0.1369,0.136
+"degree-days, base 22 °C, quadratic",0.1371,0.1363
+"degree-hours, base 22 °C, proportional",0.1375,0.1372
+"degree-days, base 22 °C, proportional",0.1386,0.1383
+"degree-hours, base selected in the folds, power",0.1404,0.1405
+"degree-days, base 22 °C, spline",0.1405,0.1397
+"degree-days, base 19 °C, identity",0.2478,0.2582
+"degree-hours, base 19 °C, identity",0.2733,0.2815
+"degree-hours, base 22 °C, identity",0.3931,0.4078
+"degree-days, base 22 °C, identity",0.7119,0.7168

@@ -1,0 +1,7 @@
+Target,Target value,"Coefficient k, daily-series evaluation","Coefficient k, monthly-operator approximation",Difference in k,"Identified records, daily-series evaluation","Identified records, monthly-operator approximation","End-century total, daily-series evaluation (GWh/yr)","End-century total, monthly-operator approximation (GWh/yr)",Difference (GWh/yr)
+Structural lower bound,2.7202,1.0837,1.1027,-0.0189,11859,11874,64.9167,64.9039,0.0128
+Projected on the simulation constraint,2.8442,0.974,0.9803,-0.0063,11856,11873,68.0433,68.1017,-0.0584
+Certificate-implied shape,2.8576,0.9634,0.9687,-0.0053,11854,11871,68.3813,68.4477,-0.0665
+"Specification envelope, high",2.8718,0.9526,0.9566,-0.004,11856,11870,68.7402,68.816,-0.0758
+Adopted central,2.9219,0.9137,0.914,-0.0003,11856,11871,70.0065,70.1142,-0.1077
+Structural upper bound,3.0066,0.854,0.849,0.005,11850,11864,72.1481,72.3153,-0.1672

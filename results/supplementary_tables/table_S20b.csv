@@ -1,0 +1,20 @@
+Method,SSP2-4.5 2030–2050 (%),SSP5-8.5 2030–2050 (%),SSP2-4.5 2080–2100 (%),SSP5-8.5 2080–2100 (%),"Mean, held-out (%)","Demand outside June–August, present / end-century (%)"
+"Original climate data: ERA5-Land reference, climate-model series for the future","Original climate data: ERA5-Land reference, climate-model series for the future","Original climate data: ERA5-Land reference, climate-model series for the future","Original climate data: ERA5-Land reference, climate-model series for the future","Original climate data: ERA5-Land reference, climate-model series for the future","Original climate data: ERA5-Land reference, climate-model series for the future","Original climate data: ERA5-Land reference, climate-model series for the future"
+"22 °C, June–August only",−0.4,+4.0,+11.1,+26.1,5.2,-
+22 °C,+8.4,+14.5,+28.0,+58.9,17.0,-
+19 °C,−4.0,−3.7,−2.0,+2.6,3.3,-
+18.6 °C,−5.0,−5.2,−4.5,−1.6,4.9,-
+"One common base, calibrated (18.76 °C)",−4.6,−4.7,−3.5,0 (target),4.3,-
+Certificate-level (k = 0.914),−5.7,−5.9,−5.2,0 (target),5.6,-
+"Climate-model changes added to daily ERA5-Land, 2015–2024","Climate-model changes added to daily ERA5-Land, 2015–2024","Climate-model changes added to daily ERA5-Land, 2015–2024","Climate-model changes added to daily ERA5-Land, 2015–2024","Climate-model changes added to daily ERA5-Land, 2015–2024","Climate-model changes added to daily ERA5-Land, 2015–2024","Climate-model changes added to daily ERA5-Land, 2015–2024"
+"Certificate-level, k = 0.935 (refitted)",−1.9,−2.3,−3.1,0 (target),2.5,20.0 / 28.2
+"Certificate-level, k = 0.914 (unchanged)",−1.6,−1.9,−2.4,+1.1,2.0,19.6 / 27.9
+"One common base, calibrated (18.70 °C)",−1.0,−1.4,−2.2,0 (target),1.5,11.6 / 27.1
+19 °C,+0.2,+0.1,−0.1,+3.2,0.1,10.9 / 26.3
+22 °C,+20.8,+26.0,+36.7,+61.7,27.8,3.8 / 18.4
+"Climate-model changes added to daily ERA5-Land, 2011–2024","Climate-model changes added to daily ERA5-Land, 2011–2024","Climate-model changes added to daily ERA5-Land, 2011–2024","Climate-model changes added to daily ERA5-Land, 2011–2024","Climate-model changes added to daily ERA5-Land, 2011–2024","Climate-model changes added to daily ERA5-Land, 2011–2024","Climate-model changes added to daily ERA5-Land, 2011–2024"
+"Certificate-level, k = 1.000 (refitted)",−2.1,−2.6,−3.3,0 (target),2.7,21.9 / 29.6
+"Certificate-level, k = 0.914 (unchanged)",−0.7,−0.8,−0.7,+4.2,0.7,20.5 / 28.5
+"One common base, calibrated (18.25 °C)",−0.7,−1.2,−1.8,0 (target),1.2,13.1 / 28.8
+19 °C,+2.4,+2.7,+3.6,+8.4,2.9,11.1 / 26.8
+22 °C,+23.5,+29.6,+42.8,+74.0,32.0,4.0 / 19.0

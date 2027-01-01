@@ -1,0 +1,12 @@
+Allocation rule,A group mean,B donor retention,"C class mean, rescaled"
+Present total (GWh/yr),23.9592,23.9592,23.9592
+End-century total (GWh/yr),70.0065,70.0065,70.0065
+"Top-decile share, present (%)",40.3562,40.8219,40.3564
+"Top-decile share, end-century (%)",41.8933,42.4818,41.9057
+"Top-decile cells retained, present to end-century",50,51,50
+"Rank correlation, present to end-century",0.9927,0.9924,0.993
+Cells top-decile under all 12 climate models,53,52,53
+Share of end-century demand in those cells (%),40.7119,40.7794,40.7749
+"Moran's I, end-century",0.6482,0.6513,0.6495
+"Pseudo p, end-century",0.001,0.001,0.001
+Share of end-century demand carried by records with a group response (%),2.8392,0,2.8392

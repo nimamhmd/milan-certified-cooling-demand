@@ -1,0 +1,59 @@
+source,predictor,field
+"certificate, geometry and envelope",heat-loss surface,SUPERFICIE_DISPERDENTE
+"certificate, geometry and envelope",gross heated volume,VOLUME_LORDO_RISCALDATO
+"certificate, geometry and envelope",gross cooled volume,VOLUME_LORDO_RAFFRESCATO
+"certificate, geometry and envelope",heated floor area,SUPERF_UTILE_RISCALDATA
+"certificate, geometry and envelope",cooled floor area,SUPERF_UTILE_RAFFRESCATA
+"certificate, geometry and envelope",surface-to-volume ratio,RAPPORTO_SV
+"certificate, geometry and envelope",equivalent summer solar area per unit floor area,A_SOL_EST_A_SUP_UTILE
+"certificate, geometry and envelope",periodic thermal transmittance,Y_IE
+"certificate, geometry and envelope",cooled volume per unit area,derived
+"certificate, geometry and envelope",logarithm of heated area,derived
+"certificate, geometry and envelope",logarithm of cooled volume,derived
+"certificate, geometry and envelope",logarithm of cooled area,derived
+"certificate, description",building age,derived
+"certificate, description",missing-age flag,derived
+"certificate, description",mechanical ventilation,VENTILAZIONE_MECCANICA
+"certificate, description",floor position,PIANO
+"certificate, description",whole-building flag,INTERO_EDIFICIO
+"certificate, description",single-unit flag,UNITA_IMMOBILIARE
+"certificate, description",number of units,NUMERO_UNITA_IMMOBILIARI
+"certificate, derived",ratio of cooled to heated area,derived
+"certificate, derived",implied room height,derived
+"certificate, derived",ratio of cooled to heated volume,derived
+"certificate, derived",absolute solar area,derived
+"certificate, derived",area per unit,derived
+"certificate, derived",heat-loss surface per unit,derived
+"certificate, derived",heat-loss surface per area,derived
+"certificate, derived",periodic transmittance times heat-loss surface,derived
+"certificate, derived",periodic transmittance times heat-loss surface per area,derived
+"certificate, derived",periodic transmittance times solar area,derived
+"certificate, derived",periodic transmittance times surface-to-volume ratio,derived
+"certificate, derived",ratio of floor area to footprint,derived
+"certificate, derived",logarithm of area,derived
+"certificate, derived",heat-loss coefficient per area,derived
+"certificate, derived",ratio of solar area to heat-loss coefficient,derived
+"certificate, derived",compactness times solar area,derived
+"certificate, derived",exposed fraction,derived
+"certificate, derived",units per floor,derived
+"certificate, derived",geometric area per unit,derived
+"topographic database, footprint",building type,EDIFC_TY
+"topographic database, footprint",building use,EDIFC_USO
+"topographic database, footprint",building state,EDIFC_STAT
+"topographic database, footprint",footprint area,derived
+"topographic database, footprint",height,derived
+"topographic database, footprint",compactness,derived
+"topographic database, footprint",perimeter,derived
+"topographic database, footprint",number of storeys,derived
+"topographic database, footprint",gross floor area,derived
+"topographic database, footprint",volume,derived
+"topographic database, footprint",construction year,ANNO_COSTRUZIONE
+"topographic database, footprint",surface-to-volume ratio of the footprint volume,derived
+"topographic database, footprint","surface-to-volume ratio, second version",derived
+"topographic database, footprint",area per storey,derived
+"topographic database, footprint",construction period,ANNO_COSTRUZIONE
+"topographic database, footprint",number of adjacent buildings,derived
+"topographic database, footprint",number of parts,derived
+"topographic database, footprint",storeys times surface-to-volume ratio,derived
+building table,certificate share of building floor area,derived
+building table,estimated mean unit area,derived

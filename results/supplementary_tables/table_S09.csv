@@ -1,0 +1,29 @@
+Field,Contiguity,Cells,Moran's I,Pseudo p,Cells without a neighbour,Passes the screen
+linked records,rook,546,0.6975,0.001,8,yes
+gross floor area,rook,546,0.6964,0.001,8,yes
+heated floor area,rook,546,0.6738,0.001,8,yes
+certified demand,rook,546,0.6556,0.001,8,yes
+"present demand, ERA5-Land 2015-2024",rook,546,0.6559,0.001,8,yes
+"end-century demand, SSP5-8.5 2080-2100",rook,546,0.6482,0.001,8,yes
+absolute increase,rook,546,0.6335,0.001,8,yes
+climate-model agreement,rook,546,0.4431,0.001,8,yes
+median height,rook,546,0.3667,0.001,8,yes
+area-adjusted residual,rook,546,0.1028,0.004,8,no
+cooling intensity,rook,546,0.0727,0.016,8,no
+inter-model spread,rook,546,0.0383,0.135,8,no
+relative increase,rook,546,0.0323,0.171,8,no
+certificate share,rook,546,0.0252,0.163,8,no
+linked records,queen,546,0.6567,0.001,2,yes
+gross floor area,queen,546,0.6767,0.001,2,yes
+heated floor area,queen,546,0.6416,0.001,2,yes
+certified demand,queen,546,0.6152,0.001,2,yes
+"present demand, ERA5-Land 2015-2024",queen,546,0.6151,0.001,2,yes
+"end-century demand, SSP5-8.5 2080-2100",queen,546,0.6061,0.001,2,yes
+absolute increase,queen,546,0.5921,0.001,2,yes
+climate-model agreement,queen,546,0.4029,0.001,2,yes
+median height,queen,546,0.2904,0.001,2,yes
+area-adjusted residual,queen,546,0.085,0.001,2,no
+cooling intensity,queen,546,0.0587,0.013,2,no
+inter-model spread,queen,546,0.0398,0.061,2,no
+relative increase,queen,546,0.0326,0.102,2,no
+certificate share,queen,546,-0.0067,0.483,2,no

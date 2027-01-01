@@ -1,0 +1,19 @@
+Quantity,Value
+cadastral crosswalk rows (Milan certificates of the raw export),402016
+"certificates assigned to a footprint (point in polygon, else nearest within 50 m)",297464
+"distinct cadastral units (cadastral key, address key as fallback)",293785
+units with repeated certification,3489
+share of units identified by the cadastral key (%),99.69
+units with a cooling requirement on a linked footprint,131637
+footprints with such a unit,16457
+B1 records / footprints / certified basis (GWh/yr),"101,334 / 12,345 / 192.283"
+B2 records / footprints / certified basis (GWh/yr),"131,572 / 16,435 / 248.079"
+Criterion 1: held-out error at most (%),7.0
+Criterion 2: median balance point within (K),1.0
+Criterion 3: rank agreement at least,0.9
+Criterion 4: floor-area share of the variance at least (%),50.0
+Criterion 5: share of top-decile cells under all 12 climate models at least,0.7
+"All criteria met, cohort C",yes
+"All criteria met, cohort B1",no
+"All criteria met, cohort B2",no
+Primary set,"C, the certificate cohort"

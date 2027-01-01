@@ -1,0 +1,6 @@
+Heat island,Present demand (GWh/yr),End-century demand (GWh/yr),Response ratio,"Change, present (%)","Change, end-century (%)","Change, ratio (%)"
+"Station-derived layer, by neighbourhood and month",30.8,80.5,2.61,+28.5,+15.0,−10.5
+"Same monthly profile, no spatial variation",30.7,80.4,2.62,+28.2,+14.9,−10.4
+"Constant +1.41 K (June–August mean), all months",31.6,82.8,2.62,+31.9,+18.2,−10.4
+"Constant +1.17 K (May–September mean), all months",30.2,80.5,2.67,+26.0,+15.0,−8.8
+"Neighbourhood mean, constant over the year",31.7,82.9,2.62,+32.2,+18.4,−10.4

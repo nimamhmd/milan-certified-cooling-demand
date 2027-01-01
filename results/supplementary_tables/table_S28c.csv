@@ -1,0 +1,33 @@
+Quantity,Primary cohort,"Restored cohort, k refitted","Restored cohort, k unchanged","Check: certificates from the selection rule, k refitted"
+Records,"12,349","13,688","13,688","13,594"
+Certified demand (GWh/yr),22.34,24.58,24.58,24.43
+Coefficient k,0.914,0.900,0.914,0.900
+Inverted records,"11,856","13,134","13,135","13,038"
+Median balance point (°C),18.6,18.6,18.5,18.6
+Lower quartile (°C),15.4,15.4,15.3,15.4
+Upper quartile (°C),21.1,21.1,21.1,21.1
+ERA5-Land 1990–2024 (GWh/yr),20.7,22.8,22.8,22.6
+ERA5-Land 2015–2024 (GWh/yr),24.0,26.4,26.3,26.2
+CMIP6 1990–2014 (GWh/yr),21.9,24.1,24.2,24.0
+SSP2-4.5 2030–2050 (GWh/yr),31.9,35.1,35.0,34.8
+SSP5-8.5 2030–2050 (GWh/yr),34.7,38.2,38.1,38.0
+SSP2-4.5 2080–2100 (GWh/yr),43.7,48.1,47.8,47.8
+SSP5-8.5 2080–2100 (GWh/yr),70.0,77.0,76.5,76.6
+"Lowest climate model, SSP5-8.5 2080–2100 (GWh/yr)",48.7,53.6,53.3,53.2
+"Highest climate model, SSP5-8.5 2080–2100 (GWh/yr)",84.7,93.2,92.4,92.6
+"Response ratio, SSP5-8.5 2080–2100",2.92,2.92,2.90,2.92
+"Mean error, held-out scenarios (%)",5.6,5.6,5.9,5.6
+"Share outside June–August, CMIP6 1990–2014 (%)",23.6,23.7,23.9,23.7
+"Share outside June–August, SSP5-8.5 2080–2100 (%)",31.3,31.3,31.4,31.3
+Populated cells,546,552,552,552
+Top-decile cells,55,56,56,56
+"Share of the top decile, certified demand (%)",40.3,40.4,40.4,40.5
+"Share of the top decile, end-century demand (%)",41.9,42.0,42.0,42.1
+"Gini coefficient, certified demand",0.595,0.597,0.597,0.598
+Cells in the top decile under all 12 climate models,53,52,53,53
+Top-decile cells found by certified floor area alone,50,50,50,49
+Variance of log demand from floor area (%),80.7,82.1,82.1,82.1
+Top-decile cells of the primary cohort retained (of 55),55,54,54,54
+Rank correlation with the primary cohort,1,0.997,0.997,0.997
+"Global Moran's I, certified demand",0.66,0.67,0.67,0.67
+Local Moran high-high cells,27,38,38,34

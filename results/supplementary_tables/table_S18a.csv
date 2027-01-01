@@ -1,0 +1,15 @@
+Setting,Value
+Program,"EnergyPlus 26.1.0, one thermal zone, 6 time steps per hour"
+Cooling and heating set points,"26 °C and 20 °C, constant"
+Cooling system,"Ideal loads, sensible and latent; supply humidity limited to 0.009 kg/kg when dehumidifying"
+Internal gains,"Lighting 2.0 W/m², equipment 3.0 W/m², one person per 33 m² (120 W), multiplied by the schedules below"
+"Occupancy schedule (fraction), all days",1.00 to 07:00; 0.75 to 08:00; 0.35 to 17:00; 0.90 to 22:00; 1.00 to 24:00
+"Lighting schedule (fraction), all days",0.10 to 07:00; 0.40 to 09:00; 0.15 to 17:00; 0.80 to 23:00; 0.20 to 24:00
+"Equipment schedule (fraction), all days",0.35 to 07:00; 0.60 to 09:00; 0.40 to 17:00; 0.75 to 23:00; 0.40 to 24:00
+Mechanical outdoor air,0.30 air changes per hour; 0.40 with certified mechanical ventilation
+Window opening (natural ventilation),Not represented
+External shading and overhangs,None
+Orientation,"South (azimuth 180°), one exposed façade"
+Ground temperature,18 °C
+Present weather,"Milano-Linate typical year, 2011–2025"
+Future weather,"Monthly climate-model changes from 1995–2014 to 2031–2050 or 2081–2100 applied to the typical year; temperature, humidity, radiation and wind; 12 climate models, two scenarios, two periods"

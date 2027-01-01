@@ -1,0 +1,3 @@
+Reference case,Years,Monthly-law total (GWh/yr),Daily-series total (GWh/yr),Difference (%),"Share outside June to August, monthly law (%)","Share outside June to August, daily series (%)","June to August degree-days above 22 °C, daily (K day)"
+ERA5 historical 1990-2024,1990-2024,20.6985,20.9719,1.3207,17.6134,20.0245,162.1
+ERA5 recent 2015-2024,2015-2024,23.9592,24.2151,1.0679,18.4687,19.6499,206.6

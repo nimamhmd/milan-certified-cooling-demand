@@ -1,0 +1,21 @@
+Quantity,Value
+adopted target,2.9219
+target from the recorded stratum shares and the floor-area weights,2.9219
+target from the stratum shares recomputed on the cohort,2.9239
+"largest stratum-share difference, recomputed against recorded (percentage points)",0.1783
+records with an unresolved floor position,1632
+"stratum share, before 1946, intermediate: recorded / recomputed",0.2667 / 0.2651
+"stratum share, 1961-1976, intermediate: recorded / recomputed",0.2211 / 0.2201
+"stratum share, 1946-1960, intermediate: recorded / recomputed",0.1868 / 0.1863
+"stratum share, from 1993, intermediate: recorded / recomputed",0.1017 / 0.1016
+"stratum share, 1977-1992, intermediate: recorded / recomputed",0.0399 / 0.0398
+"stratum share, before 1946, ground: recorded / recomputed",0.0388 / 0.0406
+"stratum share, 1961-1976, ground: recorded / recomputed",0.0279 / 0.0286
+"stratum share, 1946-1960, ground: recorded / recomputed",0.0261 / 0.0265
+"stratum share, from 1993, ground: recorded / recomputed",0.0226 / 0.0217
+"stratum share, from 1993, top: recorded / recomputed",0.0213 / 0.0221
+"stratum share, 1961-1976, top: recorded / recomputed",0.0185 / 0.0186
+"stratum share, 1946-1960, top: recorded / recomputed",0.0111 / 0.0110
+"stratum share, 1977-1992, ground: recorded / recomputed",0.0075 / 0.0075
+"stratum share, 1977-1992, top: recorded / recomputed",0.0053 / 0.0054
+"stratum share, before 1946, top: recorded / recomputed",0.0047 / 0.0050

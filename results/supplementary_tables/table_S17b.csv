@@ -1,0 +1,14 @@
+Design,Level,Cut-off p,High-high,Low-low,Low-high,High-low,Share of the field in high-high cells (%),Top-decile cells in high-high cells,Cells of the adopted 27-cell core
+"rook, raw scale",p <= 0.05,0.05,76,64,6,1,44.0724,45,
+"rook, raw scale",p <= 0.01,0.01,45,9,2,0,28.3718,31,
+"rook, raw scale",p <= 0.001,0.001,10,1,1,0,7.515,9,
+"rook, raw scale",FDR q <= 0.10,0.0156,58,22,5,0,35.48,37,
+"rook, raw scale",FDR q <= 0.05 (adopted),0.0028,27,2,2,0,18.8126,23,
+"rook, raw scale",FDR q <= 0.01,none,0,0,0,0,0,0,
+"rook, raw scale, seed 20260905",FDR q <= 0.05,0.0028,27,,,,18.8126,23,27
+"rook, raw scale, seed 1",FDR q <= 0.05,0.003,29,,,,19.5251,23,27
+"rook, raw scale, seed 2",FDR q <= 0.05,0.0032,31,,,,20.3025,24,27
+"rook, raw scale, seed 3",FDR q <= 0.05,0.0032,30,,,,20.1056,24,27
+"rook, log10 scale",FDR q <= 0.05,0.0067,64,7,1,0,37.4682,40,27
+"queen, raw scale",FDR q <= 0.05,0.0126,82,62,4,0,46.5212,47,27
+"queen, log10 scale",FDR q <= 0.05,0.0136,113,30,2,4,56.6074,51,27

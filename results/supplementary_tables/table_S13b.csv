@@ -1,0 +1,21 @@
+Variant,"Earlier cohort, 12,365 records","abstain: drop both links of each duplicated certificate (12,361)","retain one link per certificate, footprint with the larger number of certificates at the address (12,363)"
+Records,12365,12361,12363
+Certified basis (GWh/yr),22.3728,22.3637,22.3683
+Coefficient k,0.914,0.9142,0.9141
+Identified records,11871,11867,11869
+ERA5-Land 1990-2024 (GWh/yr),20.7305,20.7221,20.7263
+ERA5-Land 2015-2024 (GWh/yr),23.9961,23.9863,23.9912
+CMIP6 1990-2014 (GWh/yr),21.9747,21.9659,21.9703
+SSP2-4.5 2030-2050 (GWh/yr),31.9157,31.9026,31.9092
+SSP5-8.5 2030-2050 (GWh/yr),34.7661,34.7519,34.759
+SSP2-4.5 2080-2100 (GWh/yr),43.7505,43.7325,43.7415
+SSP5-8.5 2080-2100 (GWh/yr),70.1142,70.0856,70.0999
+Held-out error (%),,5.6021,5.602
+Populated cells,,554,554
+Top-decile cells,,56,56
+"Top-decile share, present (%)",,40.8276,40.8194
+"Top-decile share, end-century (%)",,42.3699,42.3627
+"Top-decile cells retained, present to end-century",,52,52
+"Rank correlation, present to end-century",,0.9925,0.9925
+Top-decile cells shared with the adopted selection,,56,56
+Rank correlation with the adopted selection,,0.9997,0.9999
