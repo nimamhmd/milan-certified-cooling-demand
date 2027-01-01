@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the related article."
+title: "Code and data for: From Building Energy Certificates to Future Cooling Demand: Certificate-Level Climate Projections and Robust Spatial Priorities"
+type: software
+version: 1.0.0
+repository-code: "https://github.com/nimamhmd/milan-certified-cooling-demand"
+authors:
+  - family-names: Mohammadi
+    given-names: Nima
+    affiliation: "Department of Structural, Geotechnical and Building Engineering, Politecnico di Torino"
+  - family-names: Narbaev
+    given-names: Timur
+    affiliation: "Department of Management and Production Engineering, Politecnico di Torino"
+  - family-names: Abolfathi
+    given-names: Soroush
+    affiliation: "School of Engineering, University of Warwick"
+keywords:
+  - cooling demand
+  - energy performance certificates
+  - balance point temperature
+  - climate adaptation planning
+  - urban heat island
+  - Milan
+license: MIT

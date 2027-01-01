@@ -1,0 +1,25 @@
+# Certificate records and run folders must never be uploaded
+data/private/*
+!data/private/README.md
+run/
+*.parquet
+records.csv
+candidates.csv
+cohort.csv
+
+# Weather files and EnergyPlus output
+*.epw
+*.err
+*.eso
+*.sql
+
+# Python and system files
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
