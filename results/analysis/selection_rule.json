@@ -1,0 +1,12 @@
+{
+  "cohort_records": 12349,
+  "footprints_with_a_selection": 12343,
+  "same_certificate": 12269,
+  "same_certificate_percent": 99.35217426512268,
+  "different_certificate": 74,
+  "no_selection_with_cooling": 6,
+  "same_certificate_latest_rule_percent": 34.45623127378735,
+  "footprints_selected_by_the_rule": 13684,
+  "selected_but_not_in_the_cohort": 1341,
+  "of_which_not_in_the_building_table": 77
+}

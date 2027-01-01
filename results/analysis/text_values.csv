@@ -1,0 +1,16 @@
+quantity,value,unit
+change of growth without GFDL-ESM4,8.09138326725749,points
+"demand, ERA5-Land 1990-2014",19.36519982326245,GWh per year
+"climate models above ERA5-Land, 1990-2014",13.301694119238716,percent
+"increase without this difference, ssp245 2030-2050",17.390146097046475,percent
+"increase without this difference, ssp585 2030-2050",27.874054808781423,percent
+growth at 6 K,2.7316610041304665,ratio
+growth at 5.31 K,2.4834533785378845,ratio
+change of growth,-9.086326056464344,percent
+calibration target after this change,2.6564099036622206,
+growth of the cooling need,2.813505941549492,ratio
+top cells shared with primary energy,50.0,cells
+cells in the top tenth of all models,53.0,cells
+"the same, exchanged balance points, mean",53.07,cells
+"the same, smallest",50.0,cells
+"the same, largest",55.0,cells

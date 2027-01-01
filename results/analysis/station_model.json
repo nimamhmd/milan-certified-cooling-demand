@@ -1,0 +1,11 @@
+{
+  "stations": 18,
+  "intercept_K": -1.284811095714154,
+  "coefficient_250m_K": 1.646807612615917,
+  "coefficient_5km_K": 2.1529459648145934,
+  "r_squared": 0.8249042424830004,
+  "rmse_fit_K": 0.40164535312595195,
+  "rmse_left_out_K": 0.48853021397846286,
+  "largest_residual_K": 0.996541978498023,
+  "stations_within_0.4_K": 11
+}

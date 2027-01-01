@@ -1,0 +1,14 @@
+{
+  "records": 12349,
+  "records_with_balance_point": 11856,
+  "certified_demand_GWh": 22.3382971563,
+  "certified_share_with_balance_point_percent": 97.26227307112563,
+  "balance_point_C": {
+    "5": 7.9419491197952565,
+    "25": 15.404701325981868,
+    "50": 18.55422188063944,
+    "75": 21.10139812913318,
+    "95": 23.866668003800186
+  },
+  "cells": 546
+}

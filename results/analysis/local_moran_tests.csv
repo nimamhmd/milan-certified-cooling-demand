@@ -1,0 +1,13 @@
+design,seed,level,cut_off_p,not significant,high-high,low-high,low-low,high-low,high_high_share_of_field_percent,top_cells_in_high_high,adopted_high_high_cells_included
+rook,20260905,p <= 0.05,0.05,399,76,6,64,1,44.072365666527276,45,27
+rook,20260905,p <= 0.01,0.01,490,45,2,9,0,28.371785385676002,31,27
+rook,20260905,p <= 0.001,0.001,534,10,1,1,0,7.515043687323107,9,10
+rook,20260905,false discovery rate 0.1,0.01563,461,58,5,22,0,35.47996812847825,37,27
+rook,20260905,false discovery rate 0.05,0.00283,515,27,2,2,0,18.812638313904802,23,27
+rook,20260905,false discovery rate 0.01,,546,0,0,0,0,0.0,0,0
+rook,1,false discovery rate 0.05,0.00297,512,29,2,3,0,19.525144952554793,23,27
+rook,2,false discovery rate 0.05,0.00318,510,31,2,3,0,20.302530839603147,24,27
+rook,3,false discovery rate 0.05,0.0032,511,30,2,3,0,20.105617256207672,24,27
+"rook, log10 scale",20260905,false discovery rate 0.05,0.00668,474,64,1,7,0,37.46816314438501,40,27
+queen,20260905,false discovery rate 0.05,0.01262,398,82,4,62,0,46.52120502465948,47,27
+"queen, log10 scale",20260905,false discovery rate 0.05,0.01357,397,113,2,30,4,56.60741581563988,51,27

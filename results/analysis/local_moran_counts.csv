@@ -1,0 +1,7 @@
+field,level,cut_off_p,not significant,high-high,low-high,low-low,high-low,high_high_share_of_field_percent,top_cells_in_high_high
+certified,false discovery rate 0.05,0.00283,515,27,2,2,0,18.812638313904802,23
+certified,p <= 0.05,0.05,399,76,6,64,1,44.072365666527276,45
+present,false discovery rate 0.05,0.00277,515,27,2,2,0,18.88622860843844,23
+present,p <= 0.05,0.05,399,77,5,64,1,44.33040214178372,44
+end of century,false discovery rate 0.05,0.00289,514,29,2,1,0,21.01219674062019,23
+end of century,p <= 0.05,0.05,409,74,5,57,1,44.47816842092332,41

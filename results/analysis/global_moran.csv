@@ -1,0 +1,27 @@
+field,contiguity,cells,moran_i,p_value,cells_without_neighbour,clustered
+records,rook,546,0.6974514978798878,0.001,8,True
+gross floor area,rook,546,0.6964376252084655,0.001,8,True
+heated floor area,rook,546,0.6737637759416528,0.001,8,True
+certified,rook,546,0.655594287563849,0.001,8,True
+present,rook,546,0.6559416995892139,0.001,8,True
+end of century,rook,546,0.6481805117160301,0.001,8,True
+absolute increase,rook,546,0.6335161923374969,0.001,8,True
+climate-model agreement,rook,546,0.44311617102103185,0.001,8,True
+area-adjusted residual,rook,546,0.10283216622828395,0.004,8,False
+cooling intensity,rook,546,0.07266325338713014,0.016,8,False
+inter-model spread,rook,546,0.03827446226440059,0.135,8,False
+relative increase,rook,546,0.03225861532436537,0.171,8,False
+end-of-century demand per m2,rook,546,0.14119453862306902,0.001,8,False
+records,queen,546,0.6567200619200836,0.001,2,True
+gross floor area,queen,546,0.676698969552131,0.001,2,True
+heated floor area,queen,546,0.6416166783172584,0.001,2,True
+certified,queen,546,0.6151589883120872,0.001,2,True
+present,queen,546,0.6151047690889875,0.001,2,True
+end of century,queen,546,0.606074065156202,0.001,2,True
+absolute increase,queen,546,0.5921179417088175,0.001,2,True
+climate-model agreement,queen,546,0.4028500412489639,0.001,2,True
+area-adjusted residual,queen,546,0.08498664679989094,0.001,2,False
+cooling intensity,queen,546,0.05874952455092307,0.013,2,False
+inter-model spread,queen,546,0.03975027198036047,0.061,2,False
+relative increase,queen,546,0.03260510059029632,0.102,2,False
+end-of-century demand per m2,queen,546,0.045215502396925907,0.032,2,False

@@ -1,0 +1,9 @@
+{
+  "rows_of_the_cadastral_table": 402016,
+  "certificates_linked_to_a_footprint": 297464,
+  "cadastral_units": 293785,
+  "units_with_repeated_certification": 3489,
+  "units_with_cadastral_key_percent": 99.68820736252701,
+  "units_with_cooling": 131637,
+  "footprints_with_such_a_unit": 16457
+}

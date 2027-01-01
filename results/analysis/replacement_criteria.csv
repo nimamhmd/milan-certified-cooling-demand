@@ -1,0 +1,4 @@
+set,error,balance_point,rank_correlation,floor_area,model_agreement,all_criteria
+C,True,True,True,True,True,True
+B1,True,True,False,True,True,False
+B2,True,True,False,True,True,False

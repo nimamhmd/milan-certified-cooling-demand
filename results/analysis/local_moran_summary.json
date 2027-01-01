@@ -1,0 +1,17 @@
+{
+  "significant_cells_with_two_sided_p": {
+    "certified": 0,
+    "present": 0,
+    "end of century": 0
+  },
+  "present and end of century, false discovery rate 0.05": {
+    "same_class": 537,
+    "significant_in_either": 36,
+    "significant_in_either_same_class": 27
+  },
+  "present and end of century, p <= 0.05": {
+    "same_class": 524,
+    "significant_in_either": 153,
+    "significant_in_either_same_class": 131
+  }
+}

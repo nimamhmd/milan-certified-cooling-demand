@@ -1,0 +1,17 @@
+climate_measure,form,min,50%,max
+degree-days,affine,8.0,11.0,11.5
+degree-days,cubic,8.5,11.25,11.75
+degree-days,free quadratic,8.0,11.5,13.0
+degree-days,identity,12.0,19.5,22.0
+degree-days,power,13.5,14.75,21.0
+degree-days,proportional,9.75,10.5,11.75
+degree-days,quadratic,8.0,13.0,13.0
+degree-days,spline,8.0,11.5,11.75
+degree-hours,affine,8.0,10.0,10.75
+degree-hours,cubic,8.0,10.5,12.75
+degree-hours,free quadratic,8.0,10.75,13.0
+degree-hours,identity,12.5,20.0,23.5
+degree-hours,power,13.0,16.0,21.0
+degree-hours,proportional,8.0,9.5,16.5
+degree-hours,quadratic,8.0,12.25,13.0
+degree-hours,spline,8.0,10.75,11.5

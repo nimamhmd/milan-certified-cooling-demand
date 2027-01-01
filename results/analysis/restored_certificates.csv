@@ -1,0 +1,9 @@
+quantity,cohort,restored buildings
+records,12349.0,1339.0
+certified_GWh,22.3382971563,2.2367610157999995
+median_cooling_kWh_m2,14.99,15.33
+area_weighted_cooling_kWh_m2,19.70936942026929,21.082477164493124
+median_heated_area_m2,69.74,64.88
+median_heating_need_kWh_m2,88.69,82.72
+classes_A1_to_A4_percent,6.089561907846789,10.380881254667662
+classes_E_to_G_percent,52.854482144303184,49.21583271097834

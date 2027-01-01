@@ -1,0 +1,8 @@
+ranking,top_cells_shared,rank_correlation,end_century_demand_in_selected_percent
+certified floor area,50,0.97487622272171,41.01859286018389
+number of certificates,39,0.9633143149780556,38.28488887644474
+gross floor area of the buildings,38,0.8725271776342671,35.76430103894118
+certified demand,50,0.991905697576328,41.47180257314453
+"present demand, one common response",50,0.992735748226079,41.549779053344814
+simulated response of the building group,50,0.9935645455797074,41.564068292889175
+certificate-level projection,55,0.9999999999999998,41.893254023522594
